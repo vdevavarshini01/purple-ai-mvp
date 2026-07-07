@@ -1,0 +1,9 @@
+{
+  "EventID": 4104,
+  "TimeCreated": "2026-07-02T10:23:45Z",
+  "Computer": "DESKTOP-JOHN01",
+  "User": "CORP\\john.doe",
+  "CommandLine": "powershell.exe -NoP -NonI -W Hidden -Enc SQBuAHYAbwBrAGUALQBXAGUAYgBSAGUAcQB1AGUAcwB0",
+  "ParentProcessName": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+  "ProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+}
